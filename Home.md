@@ -1,7 +1,7 @@
 **Team22_project!**
 ================ 
 
-1. [주제](https://github.com/Han-Jeong-min/team_project.wiki.git)
+[주제](https://github.com/Han-Jeong-min/team_project.wiki.git)
 2. [기능](#기능들)
 3. [역할분담](#조원)
 
