@@ -1,4 +1,5 @@
-**Team22_project!**
+**22Team 악기상에 오신 것을 환영합니다!!**
+![악기상](https://cdn.pixabay.com/photo/2016/08/11/16/35/store-1586117_960_720.jpg)
 ================ 
 
 1. [주제](https://github.com/Han-Jeong-min/team_project/wiki/%EC%A3%BC%EC%A0%9C)
