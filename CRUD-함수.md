@@ -36,7 +36,7 @@
 ![이름으로 검색](https://user-images.githubusercontent.com/79907280/118442730-ed6dc880-b725-11eb-946f-d51bfd4c1cd4.png)
 
 # 가격으로 검색하기
-> 사용자가 가격을 입력한 후 리스트와 비교해 가격보다 큰 값의 리스트들을 보여줍니다.
+> 사용자가 가격을 입력한 후 리스트와 비교해 가격이 같거나 큰 값의 리스트들을 보여줍니다.
 
 ![가격으로 검색](https://user-images.githubusercontent.com/79907280/118445824-dfba4200-b729-11eb-84b1-09265d6424b2.png)
 
@@ -46,6 +46,6 @@
 ![별점으로 검색](https://user-images.githubusercontent.com/79907280/118445794-daf58e00-b729-11eb-96e8-cf89c3f8d16d.png)
 
 # 중량으로 검색하기
-> 사용자가 입력한 중량과 리스트의 중량을 비교해 입력한 중량보다 큰 중량의 리스트들을 보여줍니다.
+> 사용자가 입력한 중량과 리스트의 중량을 비교해 입력한 중량보다 같거나 큰 중량의 리스트들을 보여줍니다.
 
 ![중량으로 검색](https://user-images.githubusercontent.com/79907280/118442737-f068b900-b725-11eb-9623-6355a66cec24.png)
