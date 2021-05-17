@@ -21,7 +21,7 @@
 # 파일 불러오기
 > instrument.txt 파일에서 정보를 불러옵니다.
 
-![파일불러오기](https://user-images.githubusercontent.com/79907280/118443868-64579100-b727-11eb-9026-21d791365918.png)
+![파일불러오기](https://user-images.githubusercontent.com/79907280/118444175-c2847400-b727-11eb-846c-25b9acf8376c.png)
 
 # 파일 저장하기
 > 추가한 데이터들을 instrument.txt 파일에 저장합니다.
