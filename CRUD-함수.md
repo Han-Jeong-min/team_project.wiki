@@ -21,23 +21,31 @@
 # 파일 불러오기
 > instrument.txt 파일에서 정보를 불러옵니다.
 
+![파일불러오기](https://user-images.githubusercontent.com/79907280/118443868-64579100-b727-11eb-9026-21d791365918.png)
 
 # 파일 저장하기
 > 추가한 데이터들을 instrument.txt 파일에 저장합니다.
 
+![파일에 저장하기](https://user-images.githubusercontent.com/79907280/118442724-eba40500-b725-11eb-977e-237d991b9ec5.png)
+
+![파일 txt](https://user-images.githubusercontent.com/79907280/118442727-ec3c9b80-b725-11eb-9960-009d18f7f8bb.png)
 
 # 이름으로 검색하기
 > 사용자가 이름을 입력해서 리스트와 같을경우 리스트에서 찾아 보여줍니다.
 
+![이름으로 검색](https://user-images.githubusercontent.com/79907280/118442730-ed6dc880-b725-11eb-946f-d51bfd4c1cd4.png)
 
 # 가격으로 검색하기
 > 사용자가 가격을 입력한 후 리스트와 비교해 가격보다 큰 값의 리스트들을 보여줍니다.
 
+![가격으로 검색](https://user-images.githubusercontent.com/79907280/118442733-ee065f00-b725-11eb-991b-9b31cdf6cde5.png)
 
 # 별점으로 검색하기
 > 사용자가 별점을 입력하면 같은 별점개수의 리스트들을 보여줍니다.
 
+![별점으로 검색](https://user-images.githubusercontent.com/79907280/118442736-efd02280-b725-11eb-9d6f-bcd0e76206de.png)
 
 # 중량으로 검색하기
 > 사용자가 입력한 중량과 리스트의 중량을 비교해 입력한 중량보다 큰 중량의 리스트들을 보여줍니다.
 
+![중량으로 검색](https://user-images.githubusercontent.com/79907280/118442737-f068b900-b725-11eb-9623-6355a66cec24.png)
